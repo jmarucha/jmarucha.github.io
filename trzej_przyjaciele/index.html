@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Trzej przyjaciele ze Szlamu</title>
+    <script type="module" crossorigin src="./assets/index-CSEytnEU.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CYOplxz8.css">
+  </head>
+  <body>
+    <div id="app">
+      <div id="game-stage">
+        <canvas id="game"></canvas>
+      </div>
+      <div id="touch-controls" aria-label="Sterowanie dotykowe">
+        <div class="touch-meta-zone">
+          <button
+            type="button"
+            class="nes-pill-btn"
+            data-touch-action="restart"
+            aria-label="Restart poziomu"
+          >
+            <svg
+              class="nes-icon nes-icon-reset"
+              viewBox="0 0 9 9"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="2" y="0" width="4" height="1" />
+              <rect x="8" y="0" width="1" height="1" />
+              <rect x="1" y="1" width="2" height="1" />
+              <rect x="5" y="1" width="4" height="1" />
+              <rect x="0" y="2" width="2" height="5" />
+              <rect x="6" y="2" width="3" height="2" />
+              <rect x="7" y="5" width="2" height="1" />
+              <rect x="6" y="6" width="2" height="1" />
+              <rect x="1" y="7" width="2" height="1" />
+              <rect x="5" y="7" width="2" height="1" />
+              <rect x="2" y="8" width="4" height="1" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="touch-dpad-zone">
+          <div id="touch-dpad" class="dpad" role="group" aria-label="Krzyżak kierunkowy">
+            <span class="dpad-arm dpad-up"></span>
+            <span class="dpad-arm dpad-down"></span>
+            <span class="dpad-arm dpad-left"></span>
+            <span class="dpad-arm dpad-right"></span>
+            <span class="dpad-center"></span>
+          </div>
+        </div>
+
+        <div class="touch-actions-zone">
+          <button
+            type="button"
+            class="nes-action-btn nes-btn-q"
+            data-touch-action="switch"
+            aria-label="Zmień brata"
+          >
+            <svg
+              class="nes-icon nes-icon-action"
+              viewBox="0 0 12 12"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="7" y="1" width="1" height="1" />
+              <rect x="7" y="2" width="2" height="1" />
+              <rect x="2" y="3" width="8" height="1" />
+              <rect x="7" y="4" width="2" height="1" />
+              <rect x="7" y="5" width="1" height="1" />
+              <rect x="4" y="6" width="1" height="1" />
+              <rect x="3" y="7" width="2" height="1" />
+              <rect x="2" y="8" width="8" height="1" />
+              <rect x="3" y="9" width="2" height="1" />
+              <rect x="4" y="10" width="1" height="1" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            class="nes-action-btn nes-btn-e"
+            data-touch-action="action"
+            aria-label="Podnieś lub odstaw brata"
+          >
+            <svg
+              class="nes-icon nes-icon-action"
+              viewBox="0 0 12 12"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <rect x="5" y="1" width="1" height="4" />
+              <rect x="3" y="2" width="1" height="3" />
+              <rect x="7" y="2" width="1" height="3" />
+              <rect x="9" y="3" width="1" height="3" />
+              <rect x="1" y="5" width="1" height="2" />
+              <rect x="2" y="6" width="1" height="2" />
+              <rect x="3" y="5" width="7" height="4" />
+              <rect x="4" y="9" width="5" height="2" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
