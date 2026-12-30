@@ -1,0 +1,8 @@
+{
+  "name": "Trzej przyjaciele ze Szlamu",
+  "short_name": "Szlam",
+  "start_url": "./",
+  "display": "fullscreen",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}

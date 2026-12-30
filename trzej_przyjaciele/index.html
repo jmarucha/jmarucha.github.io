@@ -6,9 +6,48 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
     />
+    <meta name="theme-color" content="#000000" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Szlam" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="canonical" href="https://jmarucha.github.io/trzej_przyjaciele/" />
     <title>Trzej przyjaciele ze Szlamu</title>
-    <script type="module" crossorigin src="./assets/index-DdGr9JOL.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-q5tpLgFQ.css">
+    <meta
+      name="description"
+      content="Jeden rodem z dzielnicy Bielany. Drugi rodem z dzielnicy Ochota. No a trzeci jest rodem z Grochowa."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="Szlamowy śpiewnik" />
+    <meta property="og:url" content="https://jmarucha.github.io/trzej_przyjaciele/" />
+    <meta property="og:title" content="Trzej przyjaciele ze Szlamu" />
+    <meta
+      property="og:description"
+      content="Jeden rodem z dzielnicy Bielany. Drugi rodem z dzielnicy Ochota. No a trzeci jest rodem z Grochowa."
+    />
+    <meta property="og:image" content="https://jmarucha.github.io/trzej_przyjaciele/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Trzej przyjaciele ze Szlamu — pixel-artowa gra logiczna w stylu NES"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Trzej przyjaciele ze Szlamu" />
+    <meta
+      name="twitter:description"
+      content="Jeden rodem z dzielnicy Bielany. Drugi rodem z dzielnicy Ochota. No a trzeci jest rodem z Grochowa."
+    />
+    <meta name="twitter:image" content="https://jmarucha.github.io/trzej_przyjaciele/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="Trzej przyjaciele ze Szlamu — pixel-artowa gra logiczna w stylu NES"
+    />
+    <script type="module" crossorigin src="./assets/index-quN5RgnR.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DpKGAUVd.css">
   </head>
   <body>
     <div id="app">
@@ -19,6 +58,7 @@
         <div class="touch-meta-zone">
           <button
             type="button"
+            id="touch-reset-btn"
             class="nes-pill-btn"
             data-touch-action="restart"
             aria-label="Restart poziomu"
@@ -40,6 +80,42 @@
               <rect x="1" y="7" width="2" height="1" />
               <rect x="5" y="7" width="2" height="1" />
               <rect x="2" y="8" width="4" height="1" />
+            </svg>
+          </button>
+          <button
+            type="button"
+            id="touch-fullscreen-btn"
+            class="nes-pill-btn nes-mini-btn"
+            aria-label="Pełny ekran"
+            aria-pressed="false"
+            hidden
+          >
+            <svg
+              class="nes-icon nes-icon-fullscreen"
+              viewBox="0 0 9 9"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+            >
+              <g class="nes-fs-enter">
+                <rect x="0" y="0" width="3" height="1" />
+                <rect x="0" y="1" width="1" height="2" />
+                <rect x="6" y="0" width="3" height="1" />
+                <rect x="8" y="1" width="1" height="2" />
+                <rect x="0" y="6" width="1" height="2" />
+                <rect x="0" y="8" width="3" height="1" />
+                <rect x="8" y="6" width="1" height="2" />
+                <rect x="6" y="8" width="3" height="1" />
+              </g>
+              <g class="nes-fs-exit">
+                <rect x="2" y="0" width="1" height="3" />
+                <rect x="0" y="2" width="2" height="1" />
+                <rect x="6" y="0" width="1" height="3" />
+                <rect x="7" y="2" width="2" height="1" />
+                <rect x="0" y="6" width="2" height="1" />
+                <rect x="2" y="6" width="1" height="3" />
+                <rect x="7" y="6" width="2" height="1" />
+                <rect x="6" y="6" width="1" height="3" />
+              </g>
             </svg>
           </button>
           <button
