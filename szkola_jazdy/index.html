@@ -3,6 +3,35 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Zielony Suzuki Swift „L” na ulicach nocnej Warszawy. Arcade 3D w stylu Vectrexa." />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Szkoła Jazdy" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:site_name" content="Szkoła Jazdy" />
+  <meta property="og:title" content="Szkoła Jazdy" />
+  <meta property="og:description" content="Zielony Suzuki Swift „L” na ulicach nocnej Warszawy. Arcade 3D w stylu Vectrexa." />
+  <meta property="og:image" content="./assets/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Zielony Suzuki Swift Szkoły Jazdy w stylu wektorowego wireframe 3D" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Szkoła Jazdy" />
+  <meta name="twitter:description" content="Zielony Suzuki Swift „L” na ulicach nocnej Warszawy. Arcade 3D w stylu Vectrexa." />
+  <meta name="twitter:image" content="./assets/og-image.png" />
+
+  <!-- Favicons & PWA -->
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
   <title>Szkoła Jazdy</title>
   <style>
     * {
@@ -16,15 +45,23 @@
     html, body {
       width: 100%;
       height: 100%;
+      height: 100dvh;
       overflow: hidden;
       background: #000000;
       touch-action: none;
+      overscroll-behavior: none;
+    }
+    body {
+      padding:
+        env(safe-area-inset-top)
+        env(safe-area-inset-right)
+        env(safe-area-inset-bottom)
+        env(safe-area-inset-left);
     }
     #app {
-      position: fixed;
-      inset: 0;
-      width: 100vw;
-      height: 100vh;
+      position: relative;
+      width: 100%;
+      height: 100%;
       overflow: hidden;
     }
     canvas {
@@ -34,7 +71,7 @@
       touch-action: none;
     }
   </style>
-  <script type="module" crossorigin src="./assets/index-DBHMZa6a.js"></script>
+  <script type="module" crossorigin src="./assets/index-D_j-kUYU.js"></script>
 </head>
 <body>
   <div id="app"></div>
